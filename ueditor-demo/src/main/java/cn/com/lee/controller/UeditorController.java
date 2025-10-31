@@ -29,5 +29,9 @@ public class UeditorController {
 		String rootPath = request.getRealPath("/");
 		return new ActionEnter( request, rootPath ).exec();
 	}
+	@GetMapping("/hey")
+	public String getRealPath(){
+		return "just for practice";
+	}
 	
 }
